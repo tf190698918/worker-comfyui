@@ -11,7 +11,7 @@ ARG ENABLE_PYTORCH_UPGRADE=false
 ARG PYTORCH_INDEX_URL
 
 # Prevents prompts from packages asking for user input during installation
-ENV DEBIAN_FRONTEND=noninter
+ENV DEBIAN_FRONTEND=noninteractive
 # Prefer binary wheels over source distributions for faster pip installations
 ENV PIP_PREFER_BINARY=1
 # Ensures output from python is printed immediately to the terminal without buffering
