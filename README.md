@@ -191,3 +191,4 @@ To enable SSH access to the worker, set the `PUBLIC_KEY` environment variable to
 - **[Development Guide](docs/development.md):** Setting up a local environment for development & testing
 - **[CI/CD Guide](docs/ci-cd.md):** Information about the automated Docker build and publish workflows.
 - **[Acknowledgments](docs/acknowledgments.md):** Credits and thanks
+<!-- build trigger 2027-01-01 attempt 3: widened GPU groups -->
